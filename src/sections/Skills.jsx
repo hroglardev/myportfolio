@@ -30,7 +30,7 @@ const SKILLS = [
     tools: [
       {
         name: 'Express',
-        icon: 'https://adware-technologies.s3.amazonaws.com/uploads/technology/thumbnail/20/express-js.png',
+        icon: 'https://www.vectorlogo.zone/logos/expressjs/expressjs-icon.svg',
         caption: 'Express'
       },
       { name: 'NestJS', icon: NestIcon, caption: 'NestJS' },
