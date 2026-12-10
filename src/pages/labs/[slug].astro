@@ -1,0 +1,65 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getLabs } from '../../data/labs.js';
+import { ui } from '../../i18n/ui.js';
+
+export function getStaticPaths() {
+  return getLabs().map((lab) => ({ params: { slug: lab.slug }, props: { lab } }));
+}
+
+const { lab } = Astro.props;
+const t = ui.en;
+const { Content } = lab;
+---
+<Base
+  lang="en"
+  title={`${lab.title} | Lucas Cubile`}
+  description={lab.summary}
+  path={`/labs/${lab.slug}/`}
+  type="article"
+>
+  <article class="wrap lab">
+    <a class="back mono" href="/#labs">← {t.lab.back}</a>
+    <header class="lab-head">
+      <h1>{lab.title}</h1>
+      <p class="muted lead">{lab.summary}</p>
+      <div class="meta">
+        {lab.date && <span class="mono muted">{t.lab.updated}: {lab.date}</span>}
+        {lab.tags && <ul class="tags">{lab.tags.map((tag) => <li class="mono">{tag}</li>)}</ul>}
+      </div>
+    </header>
+    <div class="lab-body">
+      <Content />
+    </div>
+  </article>
+</Base>
+
+<style>
+  .lab { max-width: 760px; padding-top: 48px; padding-bottom: 48px; }
+  .back { font-size: 14px; }
+  .lab-head { margin: 28px 0 36px; padding-bottom: 28px; border-bottom: 1px solid var(--border); }
+  .lab-head h1 { font-size: clamp(32px, 5vw, 44px); font-weight: 700; letter-spacing: -0.02em; }
+  .lead { font-size: 18px; margin-top: 14px; }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 18px; font-size: 13px; }
+  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; }
+  .tags li { font-size: 12px; padding: 3px 8px; border-radius: 6px; background: var(--surface-2); border: 1px solid var(--border); }
+
+  .lab-body { font-size: 17px; }
+  .lab-body :global(h2) { font-size: 24px; margin: 40px 0 14px; }
+  .lab-body :global(h3) { font-size: 19px; margin: 28px 0 10px; }
+  .lab-body :global(p), .lab-body :global(ul), .lab-body :global(ol) { margin: 0 0 16px; }
+  .lab-body :global(li) { margin: 4px 0; }
+  .lab-body :global(img) { border-radius: 10px; border: 1px solid var(--border); margin: 20px 0; }
+  .lab-body :global(code) {
+    font-family: var(--font-mono); font-size: 0.88em;
+    background: var(--surface-2); border: 1px solid var(--border); border-radius: 5px; padding: 1px 5px;
+  }
+  .lab-body :global(pre) {
+    background: var(--surface) !important; border: 1px solid var(--border);
+    border-radius: 10px; padding: 16px; overflow-x: auto; font-size: 14px; margin: 0 0 20px;
+  }
+  .lab-body :global(pre code) { background: none; border: 0; padding: 0; }
+  .lab-body :global(blockquote) { margin: 0 0 16px; padding: 4px 18px; border-left: 3px solid var(--accent); color: var(--muted); }
+  .lab-body :global(table) { width: 100%; border-collapse: collapse; margin: 0 0 20px; font-size: 15px; }
+  .lab-body :global(th), .lab-body :global(td) { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+</style>

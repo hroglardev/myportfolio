@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import Home from '../../components/Home.astro';
+import { ui } from '../../i18n/ui.js';
+
+const lang = 'es';
+const t = ui[lang];
+---
+<Base
+  lang={lang}
+  title={t.meta.title}
+  description={t.meta.description}
+  path="/es/"
+  alternates={{ en: '/', es: '/es/', it: '/it/' }}
+>
+  <Home lang={lang} />
+</Base>
