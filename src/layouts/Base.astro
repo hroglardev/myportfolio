@@ -209,7 +209,7 @@ const personLd = {
   :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
   h1, h2, h3 { line-height: 1.2; margin: 0; letter-spacing: -0.01em; }
   p { margin: 0; }
-  .mono { font-family: var(--font-mono); }
+  .mono { font-family: var(--font-mono); font-variant-ligatures: none; }
   .muted { color: var(--muted); }
   .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
 
@@ -249,7 +249,7 @@ const personLd = {
   }
 
   /* Shared building blocks */
-  .section { padding: 72px 0; }
+  .section { padding: 56px 0; }
   .section-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 28px; }
   .section-head h2 { font-size: 28px; font-weight: 700; }
   .section-head .num { font-family: var(--font-mono); color: var(--accent); font-size: 14px; }
