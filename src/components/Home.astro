@@ -9,8 +9,8 @@ const labs = getLabs();
 const skillGroups = ['networking', 'systems', 'dev'];
 
 // Terminal card in the hero. Kept in English in every language, like real command output.
-const pad = (k) => k.padEnd(11, ' ') + ': ';
-const indent = ' '.repeat(13);
+const pad = (k) => k.padEnd(9, ' ') + ': ';
+const indent = ' '.repeat(11);
 const certNames = { 'AWS Certified Cloud Practitioner': 'AWS Cloud Practitioner' };
 const certWidth = Math.max(...certifications.map((c) => (certNames[c.name] || c.name).length));
 const terminal = [
@@ -19,11 +19,11 @@ const terminal = [
   { text: pad('work') + 'remote / relocation' },
   ...['Spanish (native)', 'English (C2)', 'Italian (B2)'].map((l, i) => ({ text: (i === 0 ? pad('languages') : indent) + l })),
   ...certifications.map((c, i) => ({
-    text: (i === 0 ? pad('certs') : indent) + (certNames[c.name] || c.name).padEnd(certWidth + 2, ' '),
-    status: c.status === 'earned' ? '[earned]' : '[in progress]',
+    text: (i === 0 ? pad('certs') : indent) + (certNames[c.name] || c.name).padEnd(certWidth + 1, ' '),
+    status: c.status === 'earned' ? '[earned]' : '[studying]',
     ok: c.status === 'earned'
   })),
-  { text: pad('homelab') + '2x Cisco switch, 2x MikroTik router' }
+  { text: pad('homelab') + '2x Cisco SW, 2x MikroTik' }
 ];
 const esc = (str) => str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const promptHtml = '<span class="prompt">lucas@lab:~$</span>';
@@ -237,7 +237,7 @@ const terminalHtml = [
     .hero { padding-top: 48px; }
     .hero-inner { grid-template-columns: minmax(0, 1fr); gap: 36px; }
     .hero-photo { width: 80px; height: 80px; }
-    .terminal pre { font-size: 11.5px; padding: 14px 16px; }
+    .terminal pre { font-size: 11px; padding: 14px 12px; }
   }
 
   .about { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: start; }
