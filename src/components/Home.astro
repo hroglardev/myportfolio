@@ -176,7 +176,7 @@ const skillGroups = ['networking', 'systems', 'dev'];
     pointer-events: none;
   }
   .hero-inner { display: grid; grid-template-columns: 1fr auto; gap: 56px; align-items: center; position: relative; }
-  .hero-status { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--accent); margin-bottom: 22px; }
+  .hero-status { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-size: 13px; color: var(--accent); margin-bottom: 22px; }
   .hero-status .sep { color: var(--muted); }
   .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
   h1 { font-size: clamp(40px, 6vw, 64px); font-weight: 700; letter-spacing: -0.025em; }
@@ -192,6 +192,8 @@ const skillGroups = ['networking', 'systems', 'dev'];
     .hero { padding-top: 48px; }
     .hero-inner { grid-template-columns: 1fr; gap: 32px; }
     .hero-photo { order: -1; }
+    .hero-status .sep { display: none; }
+    .hero-status .muted { flex-basis: 100%; padding-left: 16px; }
     .hero-photo img { width: 148px; height: 148px; box-shadow: 0 0 0 5px var(--surface), 0 0 0 6px var(--border); }
   }
 
