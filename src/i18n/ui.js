@@ -12,13 +12,13 @@ export const ui = {
     meta: {
       title: 'Lucas Cubile | IT Support & Networking',
       description:
-        'Lucas Cubile, Systems student in Neuquén, Argentina, focused on IT support and networking. Preparing for the CCNA and building a hands-on homelab. Open to remote work.'
+        'Lucas Cubile, Systems student in Neuquén, Argentina, focused on IT support and networking. Preparing for the CCNA and building a hands-on homelab. Open to remote work and relocation.'
     },
     nav: { about: 'About', skills: 'Skills', certs: 'Certifications', labs: 'Labs', contact: 'Contact' },
     theme: 'Toggle light/dark mode',
     hero: {
       status: 'status: open to work',
-      where: 'Neuquén, AR · remote',
+      where: 'Neuquén, AR · remote or relocation',
       role: 'IT Support & Networking',
       lead:
         "I'm a third-year Systems student focused on help desk and network infrastructure. I'm preparing for the CCNA and building a physical homelab to practice what I study.",
@@ -32,7 +32,7 @@ export const ui = {
       facts: [
         ['Studying', 'Licenciatura en Sistemas, 3rd year'],
         ['Languages', 'Spanish (native), English C2, Italian B2'],
-        ['Based in', 'Neuquén, Argentina, open to remote work']
+        ['Based in', 'Neuquén, Argentina, open to remote work and relocation']
       ]
     },
     skills: {
@@ -63,7 +63,7 @@ export const ui = {
     },
     contact: {
       title: 'Contact',
-      text: 'Looking for a help desk or IT support role, remote or in Neuquén. The fastest way to reach me is email.'
+      text: 'Looking for a help desk or IT support role: remote, in Neuquén, or with relocation. The fastest way to reach me is email.'
     },
     footer: 'Built with Astro, hosted on Vercel.',
     lab: { back: 'Back to home', updated: 'Updated', note: 'This write-up is in English.' }
@@ -73,13 +73,13 @@ export const ui = {
     meta: {
       title: 'Lucas Cubile | Soporte IT y Redes',
       description:
-        'Lucas Cubile, estudiante de Sistemas en Neuquén, Argentina, enfocado en soporte IT y redes. Preparando el CCNA y armando un homelab práctico. Disponible para trabajo remoto.'
+        'Lucas Cubile, estudiante de Sistemas en Neuquén, Argentina, enfocado en soporte IT y redes. Preparando el CCNA y armando un homelab práctico. Disponible para trabajo remoto y reubicación.'
     },
     nav: { about: 'Sobre mí', skills: 'Habilidades', certs: 'Certificaciones', labs: 'Labs', contact: 'Contacto' },
     theme: 'Cambiar modo claro/oscuro',
     hero: {
       status: 'estado: buscando trabajo',
-      where: 'Neuquén, AR · remoto',
+      where: 'Neuquén, AR · remoto o reubicación',
       role: 'Soporte IT y Redes',
       lead:
         'Soy estudiante de tercer año de la Licenciatura en Sistemas, enfocado en help desk e infraestructura de redes. Estoy preparando el CCNA y armando un homelab físico para practicar lo que estudio.',
@@ -93,7 +93,7 @@ export const ui = {
       facts: [
         ['Estudio', 'Licenciatura en Sistemas, 3.er año'],
         ['Idiomas', 'Español (nativo), inglés C2, italiano B2'],
-        ['Ubicación', 'Neuquén, Argentina, disponible para remoto']
+        ['Ubicación', 'Neuquén, Argentina, disponible para remoto y reubicación']
       ]
     },
     skills: {
@@ -124,7 +124,7 @@ export const ui = {
     },
     contact: {
       title: 'Contacto',
-      text: 'Busco un puesto de help desk o soporte IT, remoto o en Neuquén. La forma más rápida de contactarme es por email.'
+      text: 'Busco un puesto de help desk o soporte IT: remoto, en Neuquén o con reubicación. La forma más rápida de contactarme es por email.'
     },
     footer: 'Hecho con Astro, alojado en Vercel.',
     lab: { back: 'Volver al inicio', updated: 'Actualizado', note: 'Esta documentación está en inglés.' }
@@ -134,13 +134,13 @@ export const ui = {
     meta: {
       title: 'Lucas Cubile | Supporto IT e Reti',
       description:
-        "Lucas Cubile, studente di Sistemi a Neuquén, Argentina, specializzato in supporto IT e reti. In preparazione per il CCNA e al lavoro su un homelab pratico. Disponibile per lavoro da remoto."
+        "Lucas Cubile, studente di Sistemi a Neuquén, Argentina, specializzato in supporto IT e reti. In preparazione per il CCNA e al lavoro su un homelab pratico. Disponibile per lavoro da remoto e trasferimento."
     },
     nav: { about: 'Chi sono', skills: 'Competenze', certs: 'Certificazioni', labs: 'Lab', contact: 'Contatti' },
     theme: 'Cambia modalità chiara/scura',
     hero: {
       status: 'stato: in cerca di lavoro',
-      where: 'Neuquén, AR · remoto',
+      where: 'Neuquén, AR · remoto o trasferimento',
       role: 'Supporto IT e Reti',
       lead:
         "Sono uno studente del terzo anno di Sistemi, concentrato su help desk e infrastruttura di rete. Mi sto preparando per il CCNA e sto costruendo un homelab fisico per mettere in pratica ciò che studio.",
@@ -154,7 +154,7 @@ export const ui = {
       facts: [
         ['Studi', 'Licenciatura en Sistemas, 3° anno'],
         ['Lingue', 'Spagnolo (madrelingua), inglese C2, italiano B2'],
-        ['Sede', 'Neuquén, Argentina, disponibile da remoto']
+        ['Sede', 'Neuquén, Argentina, disponibile da remoto e al trasferimento']
       ]
     },
     skills: {
@@ -185,7 +185,7 @@ export const ui = {
     },
     contact: {
       title: 'Contatti',
-      text: "Cerco un ruolo di help desk o supporto IT, da remoto o a Neuquén. Il modo più rapido per contattarmi è l'email."
+      text: "Cerco un ruolo di help desk o supporto IT: da remoto, a Neuquén o con trasferimento. Il modo più rapido per contattarmi è l'email."
     },
     footer: 'Realizzato con Astro, ospitato su Vercel.',
     lab: { back: 'Torna alla home', updated: 'Aggiornato', note: 'Questa documentazione è in inglese.' }

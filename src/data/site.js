@@ -8,7 +8,7 @@ export const person = {
   fullName: 'Lucas Martín Cubile',
   email: 'cubilelucas@gmail.com',
   location: 'Neuquén, Argentina',
-  photo: '/img/me.webp',
+  photo: '/img/lucas.webp',
   // Put your CV in /public (for example /public/cv-lucas-cubile.pdf) and set the path here.
   // While this is null, the "Download CV" button is hidden.
   cvUrl: null
